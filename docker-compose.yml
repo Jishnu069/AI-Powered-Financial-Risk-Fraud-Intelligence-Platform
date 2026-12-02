@@ -1,0 +1,40 @@
+services:
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    container_name: fraud_backend
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./mlflow.db:/app/mlflow.db
+      - ./mlruns:/app/mlruns
+
+    environment:
+      MLFLOW_TRACKING_URI: "sqlite:////app/mlflow.db"
+      PYTHONUNBUFFERED: "1"
+
+    restart: unless-stopped
+
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+
+    container_name: fraud_frontend
+
+    ports:
+      - "8501:8501"
+
+    environment:
+      API_URL: "http://backend:8000"
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped

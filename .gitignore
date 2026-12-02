@@ -1,0 +1,160 @@
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.crt
+
+# ============================================================
+# Jupyter
+# ============================================================
+
+.ipynb_checkpoints/
+
+# ============================================================
+# MLflow
+# ============================================================
+
+mlruns/
+mlflow.db
+mlflow.db-journal
+mlflow.db-wal
+mlflow.db-shm
+
+# ============================================================
+# Machine Learning Models
+# ============================================================
+
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+
+# ============================================================
+# Datasets
+# ============================================================
+
+# Raw datasets
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.parquet
+
+# Processed datasets
+data/processed/*.csv
+data/processed/*.xlsx
+data/processed/*.xls
+data/processed/*.parquet
+
+# Other large data files
+*.zip
+*.gz
+*.tar
+*.tar.gz
+
+# ============================================================
+# Generated Reports / Temporary Files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+
+# Keep report CSV if you want to show model comparison
+# reports/model_comparison.csv
+
+# ============================================================
+# Docker
+# ============================================================
+
+*.pid
+
+# ============================================================
+# Operating System
+# ============================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============================================================
+# IDE / Editors
+# ============================================================
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.iml
+
+# ============================================================
+# Temporary / Backup Files
+# ============================================================
+
+*.bak
+*.swp
+*.swo
+*.orig
+*.old
+
+# ============================================================
+# Node / Frontend temporary files
+# ============================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# Streamlit
+# ============================================================
+
+.streamlit/secrets.toml
